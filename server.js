@@ -17,9 +17,9 @@ app.use(express.json());
 app.use(cors());
 
 // SIngle domain whitelist
-app.use(cors({
-    origin:'https://cruz-jerwin15-countries-v1.vercel.app/'
-}));
+// app.use(cors({
+//     origin:'https://cruz-jerwin15-countries-v1.vercel.app/'
+// }));
 
 // Multiple domain whitelist
 // const allowedOrigins = ['https://codeandbug.com','https://cruz-jerwin15-countries-v1.vercel.app/'];
